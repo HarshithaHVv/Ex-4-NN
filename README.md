@@ -118,6 +118,8 @@ Normalize our dataset.
 8. Finally, call the functions confusion_matrix(), and the classification_report() in order to evaluate the performance of our classifier.
 
 <H3>Program:</H3> 
+
+```
 import pandas as pd
 from sklearn import preprocessing
 from sklearn.model_selection import train_test_split
@@ -152,7 +154,7 @@ flower_predictions=le.inverse_transform(predictions)
 print(flower_predictions)
 print(confusion_matrix(y_test,predictions))
 print(classification_report(y_test,predictions))
-
+```
 <H3>Output:</H3>
 <img width="1057" height="511" alt="Screenshot 2025-09-27 114242 (1)" src="https://github.com/user-attachments/assets/7d846832-3022-4b50-9f68-c10d0785a204" />
 
